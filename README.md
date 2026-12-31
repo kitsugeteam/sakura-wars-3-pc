@@ -26,13 +26,14 @@
 
 Your discs are only read, never copied or changed. Leave them where they are: the game needs them to run. Allow about 2 GB. Windows may show a blue warning, because the program is not signed: click *More info*, then *Run anyway*.
 
-64-bit Windows 10 or 11 and a graphics card with Vulkan. This is a **first version (0.2)**, still being tested. The installer is in French only for now.
+64-bit Windows 10 or 11 and a graphics card with Vulkan. This is a **first version (0.3)**, still being tested. The installer is in French only for now.
 
 ## What it adds
 
 - **Widescreen** 16:9 for battles and many scenes; the others keep their original 4:3 frame, never stretched.
 - **High resolution** 3D battles, with a free camera on the right stick. The 2D art keeps its original look: no AI upscaling.
 - **Four save states**, fast-forward, scene skip, display filters: press *Select*.
+- **Eight memory cards (VMU)**, chosen in the start menu: eight separate playthroughs, each with its own four save states.
 - **No disc swapping**: the three discs follow each other.
 - **Our French translation**: switch between Japanese and French from the menu.
 
@@ -62,6 +63,6 @@ Unofficial, free, fan-made project, not affiliated with SEGA. *Sakura Wars* belo
 
 Au lancement, le jeu cherche les nouvelles versions de lui-même et de la [traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr), et demande avant de les installer. Vos sauvegardes sont gardées.
 
-C'est une **première version (0.2)**, encore en cours d'essai.
+C'est une **première version (0.3)**, encore en cours d'essai.
 
 Projet de fans, non officiel et gratuit, réalisé avec l'aide de l'IA. *Sakura Wars* appartient à SEGA.
