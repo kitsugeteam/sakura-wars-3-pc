@@ -30,7 +30,7 @@ Your discs are only read, never copied or changed. Leave them where they are: th
 
 ## What it adds
 
-- **Widescreen** 16:9 for battles and many scenes; the others keep their original 4:3 frame, never stretched.
+- **Widescreen** 16:9 or 16:10 (it follows your screen) for battles and many scenes; the others keep their original 4:3 frame, never stretched.
 - **High resolution** 3D battles, with a free camera on the right stick. The 2D art keeps its original look: no AI upscaling.
 - **Four save states**, fast-forward, scene skip, display filters: press *Select*.
 - **Eight memory cards (VMU)**, chosen in the start menu: eight separate playthroughs, each with its own four save states.
