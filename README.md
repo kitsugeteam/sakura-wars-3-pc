@@ -26,7 +26,7 @@
 
 Your discs are only read, never copied or changed. Leave them where they are: the game needs them to run. Allow about 2 GB. Windows may show a blue warning, because the program is not signed: click *More info*, then *Run anyway*.
 
-64-bit Windows 10 or 11 and a graphics card with Vulkan. This is a **first version (0.1)**: so far it has only been tested on one PC, with Windows 11. The installer is in French only for now.
+64-bit Windows 10 or 11 and a graphics card with Vulkan. This is a **first version (0.2)**, still being tested. The installer is in French only for now.
 
 ## What it adds
 
@@ -62,6 +62,6 @@ Unofficial, free, fan-made project, not affiliated with SEGA. *Sakura Wars* belo
 
 Au lancement, le jeu cherche les nouvelles versions de lui-même et de la [traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr), et demande avant de les installer. Vos sauvegardes sont gardées.
 
-C'est une **première version (0.1)**, essayée pour l'instant sur un seul PC, avec Windows 11.
+C'est une **première version (0.2)**, encore en cours d'essai.
 
 Projet de fans, non officiel et gratuit, réalisé avec l'aide de l'IA. *Sakura Wars* appartient à SEGA.
