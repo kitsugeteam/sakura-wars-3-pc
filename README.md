@@ -1,0 +1,67 @@
+<p align="center"><img src="images/icone.png" alt="" width="128"></p>
+
+<h1 align="center">Sakura Wars 3 on PC</h1>
+
+<p align="center">
+  A recompiler that turns your own copy of <i>Sakura Wars 3</i> (Dreamcast, 2001) into a native Windows game, in Japanese or in French.<br>
+  <i>Un recompilateur qui fabrique un vrai jeu Windows à partir de votre propre copie de Sakura Wars 3, en japonais ou en français.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest"><b>⬇ Download for Windows</b></a> · <a href="#en-français">En français</a> · <a href="https://github.com/kitsugeteam/sakura-wars-3-fr">French translation</a> · <a href="https://github.com/kitsugeteam">Kitsuge Team</a>
+</p>
+
+> You need your own copy of the **three Japanese discs** (GDI, CUE or CHD). **No program, artwork, sound or video file from the game is included**: the installer reads your discs and builds the game on your PC.
+
+| | |
+|:---:|:---:|
+| <img src="images/combat.jpg" alt="A battle in widescreen" width="420"><br>*Battles in true widescreen* | <img src="images/place.jpg" alt="A square in Paris" width="420"><br>*A stroll through Paris* |
+| <img src="images/installer_dossier.jpg" alt="Choosing the folder" width="420"><br>*Choose where the game goes* | <img src="images/installer_fabrication.jpg" alt="Building the game" width="420"><br>*The game is built from your discs* |
+
+## Install
+
+1. Download `Sakura-Wars-3-PC-….exe` from the [latest release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest) and open it.
+2. Show the folder that contains your three discs, choose Japanese or French, then the folder for the game.
+3. Wait a few minutes: the program on your disc is translated to C++, compiled and checked. A desktop shortcut is created.
+
+Your discs are only read, never copied or changed. Leave them where they are: the game needs them to run. Allow about 2 GB. Windows may show a blue warning, because the program is not signed: click *More info*, then *Run anyway*.
+
+64-bit Windows 10 or 11 and a graphics card with Vulkan. This is a **first version (0.1)**: so far it has only been tested on one PC, with Windows 11. The installer is in French only for now.
+
+## What it adds
+
+- **Widescreen** 16:9 for battles and many scenes; the others keep their original 4:3 frame, never stretched.
+- **High resolution** 3D battles, with a free camera on the right stick. The 2D art keeps its original look: no AI upscaling.
+- **Four save states**, fast-forward, scene skip, display filters: press *Select*.
+- **No disc swapping**: the three discs follow each other.
+- **Our French translation**: switch between Japanese and French from the menu.
+
+## Updates
+
+When the game starts, it looks for a newer version of itself and of the French translation, and asks before installing. Saves and save states are kept.
+
+## Source code and credits
+
+The source code is attached to each [release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest) (GPL-2.0). The engine is based on [dream-recomp](https://github.com/phobos665/dream-recomp). The installer carries [GCC and binutils](https://gcc.gnu.org), [FFmpeg](https://ffmpeg.org) and MAME's `chdman`; their licences are listed in the installer.
+
+AI-assisted, human-directed. AI tools: Claude (Anthropic), with ChatGPT and Codex (OpenAI). The lettering of the French logo, used in the icon, was made with Gemini (Google).
+
+Unofficial, free, fan-made project, not affiliated with SEGA. *Sakura Wars* belongs to SEGA.
+
+---
+
+## En français
+
+**[Télécharger pour Windows](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest)** : prenez `Sakura-Wars-3-PC-….exe`.
+
+1. Ouvrez l'installateur et montrez-lui le dossier qui contient vos trois disques japonais (GDI, CUE ou CHD).
+2. Choisissez japonais ou français, puis le dossier où enregistrer le jeu.
+3. Attendez quelques minutes : le jeu est fabriqué à partir de vos disques, et un raccourci est créé sur le bureau.
+
+**Rien du jeu n'est fourni** : ni programme, ni image, ni son, ni vidéo. Vos disques sont seulement lus. Laissez-les à leur place, le jeu en a besoin pour tourner. Comptez environ 2 Go. Si Windows affiche un avertissement bleu : *Informations complémentaires*, puis *Exécuter quand même*.
+
+Au lancement, le jeu cherche les nouvelles versions de lui-même et de la [traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr), et demande avant de les installer. Vos sauvegardes sont gardées.
+
+C'est une **première version (0.1)**, essayée pour l'instant sur un seul PC, avec Windows 11.
+
+Projet de fans, non officiel et gratuit, réalisé avec l'aide de l'IA. *Sakura Wars* appartient à SEGA.
