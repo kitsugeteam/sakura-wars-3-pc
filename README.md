@@ -20,13 +20,13 @@
 
 ## Install
 
-1. Download `Sakura-Wars-3-PC-….exe` from the [latest release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest) and open it.
-2. Show the folder that contains your three discs, choose Japanese or French, then the folder for the game.
+1. Download `Sakura-Wars-3-PC-….exe` from the [latest release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest), open it and choose its language: Japanese, French or English.
+2. Show the folder that contains your three discs, choose the original Japanese game or our French patch, then the folder for the game.
 3. Wait a few minutes: the program on your disc is translated to C++, compiled and checked. A desktop shortcut is created.
 
 Your discs are only read, never copied or changed. Leave them where they are: the game needs them to run. Allow about 2 GB. Windows may show a blue warning, because the program is not signed: click *More info*, then *Run anyway*.
 
-64-bit Windows 10 or 11 and a graphics card with Vulkan. This is a **first version (0.4)**, still being tested. The installer is in French only for now.
+64-bit Windows 10 or 11 and a graphics card with Vulkan. This is an **early version**, still being tested.
 
 ## What it adds
 
@@ -35,7 +35,7 @@ Your discs are only read, never copied or changed. Leave them where they are: th
 - **Four save states**, fast-forward, scene skip, display filters: press *Select*.
 - **Several memory cards (VMU)**: create a new one with *Y* on the game's own memory card screen, up to eight. Each has its own saves and its own four save states.
 - **Resume where you left off**: after the logos, the game offers your latest save state, with its picture, date and episode.
-- **Menu in five languages**: French, English, Spanish, German and Italian (the story itself is in Japanese or French).
+- **Menu in six languages**: Japanese, French, English, Spanish, German and Italian (the story itself is in Japanese or French).
 - **No disc swapping**: the three discs follow each other.
 - **Our French translation**: switch between Japanese and French from the menu.
 
@@ -57,16 +57,16 @@ Unofficial, free, fan-made project, not affiliated with SEGA. *Sakura Wars* belo
 
 **[Télécharger pour Windows](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest)** : prenez `Sakura-Wars-3-PC-….exe`.
 
-1. Ouvrez l'installateur et montrez-lui le dossier qui contient vos trois disques japonais (GDI, CUE ou CHD).
-2. Choisissez japonais ou français, puis le dossier où enregistrer le jeu.
+1. Ouvrez l'installateur, choisissez sa langue (japonais, français ou anglais), puis montrez-lui le dossier qui contient vos trois disques japonais (GDI, CUE ou CHD).
+2. Choisissez le jeu japonais d'origine ou notre patch français, puis le dossier où enregistrer le jeu.
 3. Attendez quelques minutes : le jeu est fabriqué à partir de vos disques, et un raccourci est créé sur le bureau.
 
 **Rien du jeu n'est fourni** : ni programme, ni image, ni son, ni vidéo. Vos disques sont seulement lus. Laissez-les à leur place, le jeu en a besoin pour tourner. Comptez environ 2 Go. Si Windows affiche un avertissement bleu : *Informations complémentaires*, puis *Exécuter quand même*.
 
 Au lancement, le jeu cherche les nouvelles versions de lui-même et de la [traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr), et demande avant de les installer. Vos sauvegardes sont gardées.
 
-Après les logos, le jeu propose de reprendre votre dernière save state. Dans l'écran de choix de la carte mémoire, *Y* crée un nouveau VMU (huit au plus), avec ses propres sauvegardes et ses quatre save states. Le menu *Select* existe en français, anglais, espagnol, allemand et italien.
+Après les logos, le jeu propose de reprendre votre dernière save state. Dans l'écran de choix de la carte mémoire, *Y* crée un nouveau VMU (huit au plus), avec ses propres sauvegardes et ses quatre save states. Le menu *Select* existe en japonais, français, anglais, espagnol, allemand et italien.
 
-C'est une **première version (0.4)**, encore en cours d'essai.
+C'est une **première version**, encore en cours d'essai.
 
 Projet de fans, non officiel et gratuit, réalisé avec l'aide de l'IA. *Sakura Wars* appartient à SEGA.
