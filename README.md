@@ -21,7 +21,7 @@
 ## Install
 
 1. Download `Sakura-Wars-3-PC-….exe` from the [latest release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest), open it and choose its language: Japanese, French or English.
-2. Show the folder that contains your three discs, choose the original Japanese game or our French patch, then the folder for the game.
+2. Show the folder that contains your three discs, choose the original Japanese game, our French patch or another team's patch, then the folder for the game.
 3. Wait a few minutes: the program on your disc is translated to C++, compiled and checked. A desktop shortcut is created.
 
 Your discs are only read, never copied or changed. Leave them where they are: the game needs them to run. Allow about 2 GB. Windows may show a blue warning, because the program is not signed: click *More info*, then *Run anyway*.
@@ -38,6 +38,13 @@ Your discs are only read, never copied or changed. Leave them where they are: th
 - **Menu in six languages**: Japanese, French, English, Spanish, German and Italian (the story itself is in Japanese or French).
 - **No disc swapping**: the three discs follow each other.
 - **Our French translation**: switch between Japanese and French from the menu.
+- **Another team's patch**, if you bring it: compatible with the [English patch by second-save](https://github.com/second-save/sakura-wars-3-en) (version 1.1). See below.
+
+## Playing in English (or with another team's patch)
+
+Download the patch from its own page, without applying it. In the installer, show your three Japanese discs, choose *Another team's patch*, then the `.zip` you downloaded. Already patched discs (GDI, CUE or CHD) work too. On an installed game, go through *Game language*.
+
+We tried the [English patch by second-save](https://github.com/second-save/sakura-wars-3-en), version 1.1: start of the game and battles of the first two episodes. It is not our work and is not included here; please report translation issues to its authors. Other patches may work, without any guarantee. In-game saves and save states are kept apart from those of the other versions.
 
 ## Updates
 
@@ -45,7 +52,7 @@ When the game starts, it looks for a newer version of itself and of the French t
 
 ## Source code and credits
 
-The source code is attached to each [release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest) (GPL-2.0). The engine is based on [dream-recomp](https://github.com/phobos665/dream-recomp). The installer carries [GCC and binutils](https://gcc.gnu.org), [FFmpeg](https://ffmpeg.org) and MAME's `chdman`; their licences are listed in the installer.
+The source code is attached to each [release](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest) (GPL-2.0). The engine is based on [dream-recomp](https://github.com/phobos665/dream-recomp). The installer carries [GCC and binutils](https://gcc.gnu.org), [FFmpeg](https://ffmpeg.org) and MAME's `chdman` and [xdelta3](https://github.com/jmacd/xdelta-gpl); their licences are listed in the installer.
 
 AI-assisted, human-directed. AI tools: Claude (Anthropic), with ChatGPT and Codex (OpenAI). The lettering of the French logo, used in the icon, was made with Gemini (Google).
 
@@ -58,7 +65,7 @@ Unofficial, free, fan-made project, not affiliated with SEGA. *Sakura Wars* belo
 **[Télécharger pour Windows](https://github.com/kitsugeteam/sakura-wars-3-pc/releases/latest)** : prenez `Sakura-Wars-3-PC-….exe`.
 
 1. Ouvrez l'installateur, choisissez sa langue (japonais, français ou anglais), puis montrez-lui le dossier qui contient vos trois disques japonais (GDI, CUE ou CHD).
-2. Choisissez le jeu japonais d'origine ou notre patch français, puis le dossier où enregistrer le jeu.
+2. Choisissez le jeu japonais d'origine, notre patch français ou le patch d'une autre équipe, puis le dossier où enregistrer le jeu.
 3. Attendez quelques minutes : le jeu est fabriqué à partir de vos disques, et un raccourci est créé sur le bureau.
 
 **Rien du jeu n'est fourni** : ni programme, ni image, ni son, ni vidéo. Vos disques sont seulement lus. Laissez-les à leur place, le jeu en a besoin pour tourner. Comptez environ 2 Go. Si Windows affiche un avertissement bleu : *Informations complémentaires*, puis *Exécuter quand même*.
@@ -66,6 +73,8 @@ Unofficial, free, fan-made project, not affiliated with SEGA. *Sakura Wars* belo
 Au lancement, le jeu cherche les nouvelles versions de lui-même et de la [traduction française](https://github.com/kitsugeteam/sakura-wars-3-fr), et demande avant de les installer. Vos sauvegardes sont gardées.
 
 Après les logos, le jeu propose de reprendre votre dernière save state. Dans l'écran de choix de la carte mémoire, *Y* crée un nouveau VMU (huit au plus), avec ses propres sauvegardes et ses quatre save states. Le menu *Select* existe en japonais, français, anglais, espagnol, allemand et italien.
+
+**Patch d'une autre équipe** : si vous l'apportez vous-même (`.zip`, `.xdelta` ou disques déjà patchés), l'installateur s'en sert. Compatible avec le [patch anglais de second-save](https://github.com/second-save/sakura-wars-3-en), version 1.1, essayé sur le début du jeu et les combats des deux premiers épisodes. Il n'est pas de nous et n'est pas fourni ici.
 
 C'est une **première version**, encore en cours d'essai.
 
